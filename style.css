@@ -1081,6 +1081,7 @@ figure.fig figcaption .ic { display: inline-block; vertical-align: -3px; margin-
   margin: 4px 0 0; font-size: 13px; line-height: 1.55; color: var(--text-soft);
 }
 .tag-ok { color: var(--green); font-weight: 700; }
+.tag-warn { color: var(--amber); font-weight: 700; }
 .tag-lead { background: linear-gradient(180deg, var(--ice-100) 0%, #fff 78%); }
 .tag-act { background: linear-gradient(180deg, #fefaf9 0%, #fff 78%); }
 .tag-act .tag-l { color: var(--red); }
@@ -1894,4 +1895,68 @@ body.srcpage .src-why { min-width: 200px; }
 @media (max-width: 620px) {
   .pager { grid-template-columns: 1fr; }
   .pg-void { display: none; }
+}
+
+/* ==========================================================================
+   Two-location switcher (Shiga Kogen 2027 / Myoko reference archive)
+   Added 2026-09-14 with the Shiga Kogen pivot.
+   ========================================================================== */
+.locsw {
+  display: flex; align-items: stretch; gap: 4px;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 11px; padding: 3px; flex: 0 0 auto;
+}
+.locsw-t {
+  display: flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 8px;
+  text-decoration: none; white-space: nowrap;
+  color: rgba(255, 255, 255, .72);
+  transition: background .16s, color .16s;
+}
+.locsw-t .ic { flex: 0 0 auto; width: 18px; height: 18px; opacity: .9; }
+.locsw-t:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.locsw-t.active { background: var(--blue-600); color: #fff; }
+.locsw-t.active .locsw-s { color: rgba(255, 255, 255, .84); }
+.locsw-l {
+  display: flex; flex-direction: column; gap: 1px;
+  font-size: 13.5px; font-weight: 700; letter-spacing: .01em; line-height: 1.25;
+}
+.locsw-s {
+  font-style: normal; font-size: 10.5px; font-weight: 600;
+  letter-spacing: .04em; color: rgba(255, 255, 255, .52); line-height: 1.2;
+}
+
+/* Paused banner shown on every Myoko reference page */
+.pausebar {
+  background: var(--amber-bg);
+  border-bottom: 1px solid #f0dcb4;
+  color: var(--amber);
+  display: flex; align-items: flex-start; gap: 10px;
+  max-width: 1140px; margin: 0 auto; padding: 11px 24px;
+  font-size: 14.2px; line-height: 1.55;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+.pausebar > .ic { flex: 0 0 auto; width: 19px; height: 19px; margin-top: 2px; }
+.pausebar p { margin: 0; }
+.pausebar b { font-weight: 750; }
+.pausebar a { color: var(--amber); font-weight: 700; }
+
+/* Row highlight inside comparison tables */
+table.rtbl tr.hi > td, table.rtbl tr.hi > th {
+  background: var(--ice-100);
+  box-shadow: inset 3px 0 0 var(--blue-600);
+}
+/* Vertical key/value tables (section 5.1 puts th inside tbody) */
+table.rtbl tbody th {
+  text-align: left; vertical-align: top; white-space: nowrap;
+  background: var(--grey-50); color: var(--text-soft);
+  font-size: 13.6px; font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .locsw { width: 100%; }
+  .locsw-t { flex: 1 1 0; justify-content: center; }
+  .pausebar { padding: 10px 16px; font-size: 13.4px; border-radius: 0; }
+  table.rtbl tbody th { white-space: normal; }
 }

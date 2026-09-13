@@ -1,3 +1,61 @@
+# Shiga2027 / Myoko2027 — 雙目的地互動簡報 Two-location Briefing
+
+> ## v9.0（2026-09-14，Lawrence 指示）—— 改去 Shiga Kogen，Myoko 轉為保留資料庫
+>
+> 目的地已由 **Myoko 妙高高原** 改為 **Shiga Kogen 志賀高原**。
+> 住寿：**Lodge Yama no Manimani 山のまにまに**（奧志賀高原），**18–23 Jan 2027**，
+> Cosy Corner 22 m² / 2 人 / 含早餐 / **房價未公開**，tel +81 269-34-2261。
+> 行程本身不變：17 Jan 抗達 Tokyo、18 Jan 上山、23 Jan 返 Tokyo。
+>
+> **Myoko 資料全部保留，不可刪除。** 只移除了原本的第 02 節「五日逐日計劃」。
+> 日後回妙高時可以直接恢復。原定五日計劃存於 `data/latest.json` 的 `myoko_status.day_plan_kept_here`。
+>
+> ### 頁面對照 Page map（v9.0）
+>
+> | 位置 | Shiga（現行） | Myoko（保留參考） |
+> |---|---|---|
+> | Hub / 今日 | `index.html` | `myoko.html`（第 01 節改為「保留狀態」） |
+> | 五日計劃 | `plan.html` | —— **已移除，不要重建** |
+> | 雪場 | `resorts.html` | `myoko-resorts.html` |
+> | 山圖 | `maps.html` | `myoko-maps.html` |
+> | 交通住寿 | `travel.html` | `myoko-travel.html` |
+> | 票券課程 | `tickets.html` | `myoko-tickets.html` |
+> | 來源摘要 | `refs.html` | `myoko-refs.html` |
+> | 完整來源表 | `sources.html`（31 條） | `myoko-sources.html` |
+>
+> 兩邊的 topbar 都有 `.locsw` 兩格切換器（志賀高原 Shiga / 妙高 Myoko）。
+> Myoko 頁面另外有 `.pausebar` 琥珀色横幅，說明行程已暗停、價格凍結日期。
+>
+> ### Build pipeline（v9.0——兩次 build，build_*.py 是 snapshot，每改 fragment 必須重新 cat）
+>
+> ```
+> cd /home/user/workspace
+> cat b1.py s2.py s3.py s4.py s5.py s6.py s7.py s8.py > build_shiga.py \
+>   && LOC=shiga python3 build_shiga.py && LOC=shiga python3 split_pages.py
+> cat b1.py m2.py m3.py b5.py p4.py p5.py p8.py > build_myoko.py \
+>   && LOC=myoko OUTFILE=myoko_mono.html SRCFILE=myoko-sources.html python3 build_myoko.py \
+>   && LOC=myoko python3 split_pages.py && rm -f myoko-repo/myoko_mono.html
+> rsync -a --delete --exclude '.git' --exclude 'archive' myoko-repo/ myoko-preview/ \
+>   && mkdir -p myoko-preview/archive && cp -r myoko-repo/archive/. myoko-preview/archive/
+> ```
+>
+> Myoko build **刻意跳過 `b4.py`**（第 02 節五日計劃），其餘 `b5.py` / `p4.py` / `p5.py` / `p8.py` 原封使用，所以沒有資料損失。
+> Fragment map：`b1` head/sprite/topbar/locswitch/helpers/currency · `s2` Shiga hero + 行程摘要 · `s3` §01 今日重點 · `s4` §02 五日計劃 · `s5` §03 雪場 · `s6` §04 山圖 + §05 交通住寿 · `s7` §06 票券課程 · `s8` §07 + 寫 sources.html + HKD post-pass · `m2` Myoko 暗停 hero · `m3` §01 保留狀態。
+> `p6.py` / `p7.py` 永久退役，永遠不要 cat。
+>
+> ### v9.0 新增監看項 Watch list
+>
+> | 日期 | 要檢的東西 |
+> |---|---|
+> | **1 Nov 2026** | Shiga Key Ticket **網上預購開賣**（5 日 ¥40,500 vs 現場 ¥45,500） |
+> | **中 Dec 2026** | Jan 2027 JR / Nagaden 班次表公佈 |
+> | 每次 | 山のまにまに房價（至今未公開，需電郵查詢） |
+> | 每次 | Nagaden 急行志賀高原線 26/27 班次表、Shiga International Ski School 課程價 |
+>
+> 以下 v8 以前的內容全部保留作為 **Myoko 參考**，範圍規則中「只講 Myoko」一條已由 v9.0 取代。
+
+---
+
 # Myoko2027 — 每日互動簡報 Daily Interactive Briefing
 
 妙高高原（Myoko Kogen）2027 年 1 月滑雪行程的每日決策儀表板。
@@ -30,7 +88,7 @@
 | 02 | 五日計劃 | `#plan` | Day 1–5 雪場安排與備案 |
 | 03 | 雪場 | `#resorts` | 各雪場初學者適合度、纜車、雪道 |
 | 04 | 山圖 / 雪道圖 | `#maps` | 4 張地圖（只放實際會去的雪場），縮圖 + lightbox |
-| 05 | 交通住宿 | `#travel` | 5.1 住宿基地 / **5.2 抵日首兩日行程 Arrival plan（17–18 Jan 2027）** / 5.3 Tokyo → Myoko 到達交通 / 5.4 酒店設施 / 5.5 區内飲食 |
+| 05 | 交通住宿 | `#travel` | 5.1 住宿基地 / **5.2 抵日首兩日行程 Arrival plan（17–18 Jan 2027）** / 5.3 Tokyo → Myoko 到達交通 / 5.4 酒店設施 / 5.5 區內飲食 |
 | 06 | 票券課程 | `#tickets` | 早鳥票、纜車票、英文教學課程 |
 | 07 | 資料來源 | `#sources` | 每條來源 + 核對日期 + 信心度 |
 
