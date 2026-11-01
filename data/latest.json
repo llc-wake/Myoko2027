@@ -1,121 +1,124 @@
 {
-  "date": "2026-10-01",
-  "version": "v9.0",
-  "sections": [
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07"
+ "date": "2026-11-01",
+ "version": "v9.0",
+ "sections": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07"
+ ],
+ "sources": 31,
+ "fx": {
+  "jpy_hkd": 0.049893,
+  "source": "ECB / Frankfurter",
+  "checked": "2026-10-30",
+  "stored_in_build": 0.05,
+  "note": "-0.2% vs stored 0.0500, below 1% threshold, kept"
+ },
+ "changes": [
+  "KEY TICKET: online sales OPEN (1 Nov notice removed; purchase page /winter/purchase/ lists asoview!, WAmazing, LINE CRAFT; Rakuten 準備中). Online 5d JPY 40,500 / window 45,500 unchanged. Action: buy 2 x 5-day = 81,000.",
+  "HOTEL: Cosy Corner 17-23 Jan still unavailable; free 10-16 Jan. Tiny Attic 18-21 gap gone; only Side by Side 18-19 free in 18-23 window. Rates still unpublished.",
+  "NAGADEN 26/27 timetable published via shigakogen.gr.jp/news/6402.html (2026-10-31, image 26-27-EXP_Timetables): season 5 Dec 2026 - 5 Apr 2027; Nagano 09:10 -> Okushiga Kogen Hotel 11:03 (was 11:07); backups 10:30->12:33, 11:15->13:08; return 09:40 -> Nagano 11:45 (was 12:15), 11:40->13:39, 13:55->15:54; fare Nagano->Okushiga JPY 3,000 (was ~2,500). Free shuttle 08:30-17:30 reconfirmed.",
+  "LESSONS 26/27: group full 4h JPY 16,500 (was 15,000), half 2h 11,500 (was 10,500); private 2h 28,000 / 3h 37,000 / 4h 49,000 / 5h 58,000. Best plan back to group full day; tickets+lessons total 114,000.",
+  "NOT re-verified: Skyliner page not text-extractable; JR Hakutaka 551 cross-checked only via Nagaden table connection column (Tokyo 06:28 -> Nagano 08:03); maps no 26/27 version seen."
+ ],
+ "archive": "archive/2026-11-01.html",
+ "repo": "https://github.com/llc-wake/Myoko2027",
+ "training": {
+  "method": "Google Form -> Google Sheet",
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSeLAHz8UONjJiR4PbydRET2NGqAT2LRgrC7Te6PLS9SSYJ2ig/viewform",
+  "form_edit": "https://docs.google.com/forms/d/1Qy8N5uhBoKAlQgjfwUW5d8DevcXXc_5m9okZzLl57yA/edit",
+  "sheet_id": "12mPcK7KE5qdhFh9XxN8xRg1W5V8n5rPtxGOX3KbTi_E",
+  "sheet_owner": "LChiurmit@gmail.com",
+  "shared_with": "lawrence@wake.hk (Editor)",
+  "reader": "fetch_training.py",
+  "records": 0
+ },
+ "sources_total": 31,
+ "arrival_plan": {
+  "d17": "Narita T1 20:20 land -> Keisei Skyliner JPY 2,580 (22:20/22:40/last 23:00) -> Keisei-Ueno -> hotel TBC",
+  "d18": "06:10 walk to JR Ueno -> Hakutaka 551 Ueno 06:34 -> Nagano 08:03 -> Nagaden bus 09:10 -> Okushiga Kogen Hotel 11:03 (JPY 3,000)",
+  "d23": "Okushiga Kogen Hotel 09:40 -> Nagano 11:45",
+  "note": "Nagaden 26/27 published 2026-10-31; Jan 2027 JR timetable publishes mid-Dec 2026. Reference only."
+ },
+ "pages": {
+  "shiga": [
+   "index.html",
+   "plan.html",
+   "resorts.html",
+   "maps.html",
+   "travel.html",
+   "tickets.html",
+   "refs.html",
+   "sources.html"
   ],
-  "sources": 31,
-  "fx": {
-    "jpy_hkd": 0.04998,
-    "source": "ECB / Frankfurter",
-    "checked": "2026-09-30",
-    "stored_in_build": 0.05,
-    "note": "moved -1.8% since 2026-09-11, above 1% threshold, rewritten"
+  "myoko": [
+   "myoko.html",
+   "myoko-resorts.html",
+   "myoko-maps.html",
+   "myoko-travel.html",
+   "myoko-tickets.html",
+   "myoko-refs.html",
+   "myoko-sources.html"
+  ]
+ },
+ "pass_watch": {
+  "shiga": {
+   "online_sales_open": "2026-11-01",
+   "season_pass_windows": [
+    "super early 1-30 Sep 2026",
+    "early 1-30 Oct 2026",
+    "regular 1 Nov - 22 Dec 2026"
+   ],
+   "season_pass_irrelevant": "only 5 riding days",
+   "online_sales_status": "OPEN (confirmed 2026-11-01)"
   },
-  "changes": [
-    "HOTEL: Yama no Manimani winter 26/27 standard bookings now open (Sirvoy). Search 18-23 Jan 2027, 2 guests: Cosy Corner UNAVAILABLE all five nights (free 24-27 Jan). No room type free for all 5 nights (Tiny Attic 18-21, Side by Side 18-19, L-Shape from 22). Rates only shown when available.",
-    "HOTEL terms: 2-7 nights, 20% non-refundable deposit, 50% within 60 days, 100% no-show, no children 3 and under; optional dinner JPY 7,700 adult / 6,600 child.",
-    "LESSON CORRECTION: Shiga International snowboard group = full day 4h JPY 15,000, half day 2h JPY 10,500 (previous build treated 10,500 as full day). Best plan lessons 2 x 15,000 = 30,000; tickets+lessons total JPY 111,000. Private from JPY 25,000 is now cheaper than 2 group full-day places.",
-    "Key Ticket unchanged: window 1d 9,500 / 5d 45,500; online 1d 8,500 / 5d 40,500; online page still says sales start 1 Nov.",
-    "Nagaden page still shows 25/26 season (6 Dec 2025 - 6 Apr 2026); shigakogen.gr.jp bus page still 25/26 and warns 26/27 will change.",
-    "Skyliner page: current table runs to 24 Nov; skyliner_1125 timetable not text-extractable this run (not re-verified). JR East /2610/ ID 038581 now points to a different train (Kashima-Jingu-Mito) - Hakutaka 551 not re-verified; Jan 2027 edition due mid-Dec anyway.",
-    "FX JPY->HKD 0.0509 -> 0.0500. Fixed countdown bug: d0 was hard-coded to 2026-09-14, now derived from TODAY."
-  ],
-  "archive": "archive/2026-09-01.html",
-  "repo": "https://github.com/llc-wake/Myoko2027",
-  "training": {
-    "method": "Google Form -> Google Sheet",
-    "form": "https://docs.google.com/forms/d/e/1FAIpQLSeLAHz8UONjJiR4PbydRET2NGqAT2LRgrC7Te6PLS9SSYJ2ig/viewform",
-    "form_edit": "https://docs.google.com/forms/d/1Qy8N5uhBoKAlQgjfwUW5d8DevcXXc_5m9okZzLl57yA/edit",
-    "sheet_id": "12mPcK7KE5qdhFh9XxN8xRg1W5V8n5rPtxGOX3KbTi_E",
-    "sheet_owner": "LChiurmit@gmail.com",
-    "shared_with": "lawrence@wake.hk (Editor)",
-    "reader": "fetch_training.py",
-    "records": 0
-  },
-  "sources_total": 31,
-  "arrival_plan": {
-    "d17": "Narita T1 20:20 land -> Keisei Skyliner JPY 2,580 (22:20/22:40/last 23:00) -> Keisei-Ueno -> hotel TBC",
-    "d18": "06:10 walk to JR Ueno -> Hakutaka 551 Ueno 06:34 -> Nagano 08:03 -> Nagaden bus 09:10 -> Okushiga Kogen Hotel 11:07",
-    "note": "Jan 2027 timetables publish mid-Dec 2026; 26/27 bus timetable not yet published. Reference only."
-  },
-  "pages": {
-    "shiga": [
-      "index.html",
-      "plan.html",
-      "resorts.html",
-      "maps.html",
-      "travel.html",
-      "tickets.html",
-      "refs.html",
-      "sources.html"
-    ],
-    "myoko": [
-      "myoko.html",
-      "myoko-resorts.html",
-      "myoko-maps.html",
-      "myoko-travel.html",
-      "myoko-tickets.html",
-      "myoko-refs.html",
-      "myoko-sources.html"
-    ]
-  },
-  "pass_watch": {
-    "shiga": {
-      "online_sales_open": "2026-11-01",
-      "season_pass_windows": [
-        "super early 1-30 Sep 2026",
-        "early 1-30 Oct 2026",
-        "regular 1 Nov - 22 Dec 2026"
-      ],
-      "season_pass_irrelevant": "only 5 riding days"
-    },
-    "myoko_frozen": {
-      "ikenotaira_super_early": "JPY 5,100 until 30 Sep 2026",
-      "akakura_kanko_super_early": "JPY 4,000, 10 Sep - 31 Oct 2026",
-      "cross_resort": "nothing on sale for 26/27"
-    }
-  },
-  "destination": "shiga",
-  "myoko_status": {
-    "state": "paused",
-    "frozen_on": "2026-09-14",
-    "day_plan_removed_from_site": true,
-    "day_plan_kept_here": [
-      "D1 Kurohime Kogen",
-      "D2 Ikenotaira / Alpen Blick",
-      "D3 Myoko Suginohara / Mitahara",
-      "D4 Akakura Onsen (+Akakan if conditions good)",
-      "D5 flexible revisit"
-    ],
-    "hotel": "Lime Resort Myoko, 池の平温泉, tel 0255-75-5115, never booked",
-    "pages": [
-      "myoko.html",
-      "myoko-resorts.html",
-      "myoko-maps.html",
-      "myoko-travel.html",
-      "myoko-tickets.html",
-      "myoko-refs.html",
-      "myoko-sources.html"
-    ]
-  },
-  "hotel": {
-    "booking_engine": "https://yamanomanimani.booking.site/en",
-    "cosy_corner_18_23_jan": "unavailable (2026-10-01)",
-    "cosy_corner_free": "24-27 Jan",
-    "dinner_jpy": 7700,
-    "deposit": "20% non-refundable"
-  },
-  "lessons": {
-    "group_full_4h": 15000,
-    "group_half_2h": 10500,
-    "private_from": 25000,
-    "checked": "2026-10-01"
+  "myoko_frozen": {
+   "ikenotaira_super_early": "JPY 5,100 until 30 Sep 2026",
+   "akakura_kanko_super_early": "JPY 4,000, 10 Sep - 31 Oct 2026",
+   "cross_resort": "nothing on sale for 26/27"
   }
+ },
+ "destination": "shiga",
+ "myoko_status": {
+  "state": "paused",
+  "frozen_on": "2026-09-14",
+  "day_plan_removed_from_site": true,
+  "day_plan_kept_here": [
+   "D1 Kurohime Kogen",
+   "D2 Ikenotaira / Alpen Blick",
+   "D3 Myoko Suginohara / Mitahara",
+   "D4 Akakura Onsen (+Akakan if conditions good)",
+   "D5 flexible revisit"
+  ],
+  "hotel": "Lime Resort Myoko, 池の平温泉, tel 0255-75-5115, never booked",
+  "pages": [
+   "myoko.html",
+   "myoko-resorts.html",
+   "myoko-maps.html",
+   "myoko-travel.html",
+   "myoko-tickets.html",
+   "myoko-refs.html",
+   "myoko-sources.html"
+  ]
+ },
+ "hotel": {
+  "booking_engine": "https://yamanomanimani.booking.site/en",
+  "cosy_corner_18_23_jan": "unavailable (2026-11-01)",
+  "cosy_corner_free": "10-16 Jan",
+  "dinner_jpy": 7700,
+  "deposit": "20% non-refundable"
+ },
+ "lessons": {
+  "group_full_4h": 16500,
+  "group_half_2h": 11500,
+  "private_2h": 28000,
+  "private_3h": 37000,
+  "private_4h": 49000,
+  "private_5h": 58000,
+  "checked": "2026-11-01"
+ }
 }
