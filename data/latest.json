@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-15",
   "version": "v9.0",
   "sections": [
     "01",
@@ -12,22 +12,23 @@
   ],
   "sources": 31,
   "fx": {
-    "jpy_hkd": 0.0491,
-    "raw": 0.049063,
+    "jpy_hkd": 0.0484,
+    "raw": 0.048392,
     "source": "ECB / Frankfurter",
-    "date": "2026-11-30",
-    "change_vs_prev": "-1.9%"
+    "date": "2026-12-14",
+    "change_vs_prev": "-1.4%"
   },
   "changes": [
-    "FX 0.0500 -> 0.0491 (-1.9%)",
-    "Key Ticket online 5d still ¥40,500; Rakuten Travel now on sale (4 channels)",
-    "Nagaden official site now shows 26/27 (12/5–4/5); 09:10→11:03, 09:40→11:45, ¥3,000 unchanged",
-    "Free shuttle now ~08:00–17:30 (12/5–5/5); 熊の湯 needs bus (access page 2026-11-10)",
-    "Skyliner 22:20/22:40/23:00 re-verified",
-    "JR 指定席 for 18/1 opens 18 Dec 10:00; Jan timetable mid-Dec",
-    "Lessons unchanged"
+    "FX 0.0491 -> 0.0484 (-1.4%)",
+    "Key Ticket online 5d still ¥40,500, on sale (official page 2026-12-13); WAmazing free cancel to 31 Mar 2027",
+    "Nagaden 26/27 unchanged: 09:10→11:03, 09:40→11:45; new Fri-only reserved 'Weekend Shiga' 8 Jan–19 Mar (irrelevant)",
+    "JR site still on Dec 2026 edition; Hakutaka 551 Ueno 06:34→Nagano 08:03 confirmed; source URL -> 2612/train/035/038631",
+    "Skyliner 22:20/22:40/23:00 (Sat/hol) re-verified",
+    "Shuttle ~08:00–17:30 unchanged",
+    "Hotel site unreachable; rate still unpublished",
+    "JR reserved seats for 18/1 open 18 Dec 10:00 JST (3 days)"
   ],
-  "archive": "archive/2026-12-01.html",
+  "archive": "archive/2026-12-15.html",
   "repo": "https://github.com/llc-wake/Myoko2027",
   "training": {
     "method": "Google Form -> Google Sheet",
@@ -44,8 +45,9 @@
     "d17": "Narita T1 20:20 land -> Keisei Skyliner JPY 2,580 (22:20/22:40/last 23:00) -> Keisei-Ueno -> hotel TBC",
     "d18": "06:10 walk to JR Ueno -> Hakutaka 551 Ueno 06:34 -> Nagano 08:03 -> Nagaden bus 09:10 -> Okushiga Kogen Hotel 11:03 (JPY 3,000)",
     "d23": "Okushiga Kogen Hotel 09:40 -> Nagano 11:45",
-    "note": "Nagaden 26/27 published 2026-10-31; Jan 2027 JR timetable publishes mid-Dec 2026. Reference only.",
-    "shuttle": "~08:00–17:30 daily, 12/5–5/5, free"
+    "note": "Nagaden 26/27 published; JR Jan 2027 edition not yet out as of 2026-12-15 (Dec edition confirms 06:34→08:03). Reference only.",
+    "shuttle": "~08:00–17:30 daily, 12/5–5/5, free",
+    "jr_source": "https://timetables.jreast.co.jp/2612/train/035/038631.html"
   },
   "pages": {
     "shiga": [
@@ -84,7 +86,7 @@
       "akakura_kanko_super_early": "JPY 4,000, 10 Sep - 31 Oct 2026",
       "cross_resort": "nothing on sale for 26/27"
     },
-    "checked": "2026-12-01",
+    "checked": "2026-12-15",
     "status": "on sale, not purchased",
     "channels": [
       "asoview!",
@@ -122,9 +124,9 @@
     "cosy_corner_free": "10-16 Jan",
     "dinner_jpy": 7700,
     "deposit": "20% non-refundable",
-    "checked": "2026-12-01",
+    "checked": "2026-12-15",
     "price": "not published",
-    "availability": "not re-checked (no browser); last 2026-11-01 Cosy Corner 17–23/1 unavailable",
+    "availability": "not re-checked (site unreachable, booking engine JS-only); last 2026-11-01 Cosy Corner 17–23/1 unavailable",
     "booked": false
   },
   "lessons": {
